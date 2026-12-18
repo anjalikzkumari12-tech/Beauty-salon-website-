@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="t">
+  <title id="t">Nail couture</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ede1"/><stop offset="1" stop-color="#e0c9ad"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dfc8"/><stop offset="1" stop-color="#e1ba98"/></linearGradient>
+    <linearGradient id="nail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6d6"/><stop offset="0.6" stop-color="#e3bfa2"/><stop offset="1" stop-color="#c9977a"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6c391"/><stop offset="1" stop-color="#b38a58"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="310" fill="#f9f1e5" opacity="0.6"/>
+  <circle cx="400" cy="400" r="330" fill="none" stroke="#b9956d" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- soft shadow -->
+  <ellipse cx="400" cy="690" rx="250" ry="40" fill="#b08d68" opacity="0.22"/>
+
+  <!-- palm / back of hand -->
+  <path d="M250 700
+           C205 620 190 530 210 450
+           C222 404 262 392 288 420
+           L330 470
+           C318 400 314 320 336 270
+           C350 238 386 238 394 274
+           C402 318 404 366 408 410
+           C414 350 420 292 440 254
+           C458 220 496 228 500 266
+           C504 320 498 380 492 440
+           C510 392 532 350 558 326
+           C588 300 618 326 606 362
+           C588 418 560 478 548 540
+           C536 604 552 654 590 700 Z"
+        fill="url(#skin)"/>
+
+  <!-- finger separations -->
+  <g fill="none" stroke="#c99c78" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <path d="M332 470 C330 520 338 570 356 610"/>
+    <path d="M408 410 C410 470 412 530 404 590"/>
+    <path d="M492 440 C490 496 482 550 466 600"/>
+  </g>
+
+  <!-- nails: thumb -->
+  <path d="M214 468 C204 432 210 404 228 394 C246 386 264 400 270 430 C276 462 260 486 238 490 C226 492 218 484 214 468 Z" fill="url(#nail)"/>
+  <path d="M228 410 C236 404 246 406 252 416" fill="none" stroke="#fff6ec" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- index nail -->
+  <path d="M328 272 C330 246 344 228 362 228 C382 228 394 248 394 276 C394 306 380 324 360 324 C340 324 327 302 328 272 Z" fill="url(#nail)"/>
+  <path d="M344 246 C352 240 362 240 370 246" fill="none" stroke="#fff6ec" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <!-- gold tip detail -->
+  <path d="M332 290 C344 310 376 310 390 290 C386 314 374 324 360 324 C346 324 336 314 332 290 Z" fill="url(#gold)" opacity="0.85"/>
+
+  <!-- middle nail -->
+  <path d="M430 254 C432 226 448 208 468 208 C488 208 502 228 502 258 C502 290 486 308 466 308 C446 308 430 286 430 254 Z" fill="url(#nail)"/>
+  <path d="M448 228 C456 222 466 222 474 228" fill="none" stroke="#fff6ec" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M434 272 C446 292 480 292 496 272 C490 296 478 308 466 308 C452 308 440 296 434 272 Z" fill="url(#gold)" opacity="0.85"/>
+
+  <!-- ring nail -->
+  <path d="M556 328 C572 304 594 302 610 318 C626 338 620 366 600 382 C580 396 558 386 550 366 C546 354 548 340 556 328 Z" fill="url(#nail)"/>
+  <path d="M570 326 C578 320 588 322 594 332" fill="none" stroke="#fff6ec" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- ring jewellery -->
+  <path d="M448 372 C460 380 480 380 494 370" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M470 372 l7 13 14 2 -10 10 2 14 -13 -7 -13 7 2 -14 -10 -10 14 -2 z" fill="url(#gold)"/>
+
+  <!-- bracelet -->
+  <path d="M236 640 C290 668 500 668 566 630" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#fbf3e7">
+    <circle cx="300" cy="658" r="9"/><circle cx="344" cy="665" r="9"/><circle cx="390" cy="668" r="9"/>
+    <circle cx="436" cy="665" r="9"/><circle cx="480" cy="658" r="9"/><circle cx="520" cy="648" r="9"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#b9956d" opacity="0.85">
+    <path d="M630 200 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 z"/>
+    <path d="M150 250 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 z"/>
+    <path d="M660 500 l3.5 9 9 3.5 -9 3.5 -3.5 9 -3.5 -9 -9 -3.5 9 -3.5 z"/>
+    <path d="M130 560 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z"/>
+  </g>
+</svg>
